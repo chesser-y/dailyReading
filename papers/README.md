@@ -47,3 +47,4 @@
 - [2611.22584 · InteractVLA](2611.22584-InteractVLA/README.md) — InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation
 - [2611.24482 · LAPIS](2611.24482-LAPIS/README.md) — Latent Action Policies from Suboptimal Data
 - [2611.25656 · A2-VLA](2611.25656-A2-VLA/README.md) — A²-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery
+- [2612.02020 · WAM-SSIL](2612.02020-WAM-SSIL/README.md) — World Action Models Are Strong Semi-Supervised Imitation Learners

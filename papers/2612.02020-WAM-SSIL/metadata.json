@@ -1,0 +1,19 @@
+{
+  "id":"2612.02020","short":"WAM-SSIL","title":"World Action Models Are Strong Semi-Supervised Imitation Learners",
+  "directory":"papers/2612.02020-WAM-SSIL","version":"v1","date":"2026-12-01","submitted_at":"2026-12-01T23:22:02+08:00","first_archived":"2026-12-04","update_type":"first_publication","date_timezone":"Asia/Shanghai",
+  "tags":["WAM","semi-supervised-imitation","video-only","action-readout"],
+  "arxiv":"https://arxiv.org/abs/2612.02020v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.02020",
+  "read":"选读HTML第3—4节、引言、图2与表1；未读完全文，未核查代码或复现实验。",
+  "intro":"目标任务视频能否在后训练阶段减少昂贵动作标注？",
+  "abstract":"在预训练WAM上，少量视频—动作示范和大量视频示范联合后训练，可提高动作标签效率；效果依赖推理时动作专家读取想象未来。",
+  "method":"当前帧、语言、状态→视频专家运行一次形成想象未来特征→动作专家读取未来特征并10步去噪生成动作块；无标签样本仅优化视频目标。",
+  "design":"混合batch一半有标签一半无标签；动作可注意视频，视频不注意动作；比较当前帧与想象未来两种attention mask。",
+  "evidence":"VLABench五track平均10%标签、RoboTwin两场景平均4%标签时，混合模型距全标签模型不超过2个百分点。VLABench Track 1、20%标签：few/mixed/all为60.4/81.8/83.8%。",
+  "limits":"同分布专家示范移除标签的仿真设置；不能外推任意人类视频、真机或所有latent action方法。代码与开放资源尚未核查。",
+  "alpha":"2026-12-04 alphaXiv zh工具返回不可访问，未取得中文AI Overview；本篇为项目基于原文的中文提炼。",
+  "inference":"固定同一批轨迹，对比标签比例与未来token attention mask，同时测闭环成功、动作读出误差、未来预测误差和延迟。",
+  "availability":"原文可访问；官方代码、权重和数据发布未核实。",
+  "retrieved_at":"2026-12-04T07:05:32+08:00","alphaxiv_checked_at":"2026-12-04T07:05:32+08:00","alphaxiv_language":null,"alpha_summary_source_language":null,"alphaxiv_status":"zh入口工具不可访问，未取得正文",
+  "pdf_sha256":"7a15037cf4976d9c3400fb1866f8060930ba454bb02bef0563bc88d377f67b88",
+  "figures":[{"kind":"pdf_crop","file":"assets/method.png","source":"https://arxiv.org/pdf/2612.02020v1","figure_number":2,"page":3,"box_pt":[50,65,565,255],"version":"v1","captured_at":"2026-12-04T07:05:32+08:00","asset_sha256":"cb020d1b12861c3a64f103a074fc45e8cad9571ea4f8c3f345cca0f5299db9c4","visual_check":"已目视检查"}]
+}
