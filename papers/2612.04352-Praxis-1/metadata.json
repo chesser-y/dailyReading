@@ -1,0 +1,16 @@
+{
+ "id":"2612.04352","short":"Praxis-1","title":"Praxis-1: From Video Pretraining to Robot Control","directory":"papers/2612.04352-Praxis-1","version":"v1","date":"2026-12-03","submitted_at":"2026-12-03T02:59:18+08:00","first_archived":"2026-12-05","update_type":"first_publication","tags":["WAM","video-pretraining","MoE","real-time-control"],
+ "arxiv":"https://arxiv.org/abs/2612.04352v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.04352","extra_sources":["https://github.com/runwayml/praxis-1-oss"],
+ "read":"选读PDF第3—5、7、21、35页；已读官方README和许可证，未核查实现/权重或复现。",
+ "abstract":"以27B视频MoE和314M动作专家联合去噪视频latent与动作，通过真实/想象未来的动作读出误差定位预测瓶颈。",
+ "intro":"如何保护视频预训练表示、生成可执行动作，并定位预测与解码各自的误差？",
+ "method":"历史图像/语言→chunk-causal视频底座→八个深度tap→动作专家结合边界位姿和带噪动作→联合去噪视频latent及动作；像素解码可省略。",
+ "design":"底座不读动作或本体状态，但接收动作损失梯度；动作专家跨注意八层编码器特征；分本体投影，联合flow matching与实时chunking。",
+ "evidence":"32个held-out DROID窗口第2—4个1.6秒chunk的末端位置误差：真实未来1.14cm、想象未来5.71cm；两步联合采样与缓存底座一次的RoboLab消融为39.3%对28.5%。",
+ "limits":"离线误差不等于闭环成功；相似物体、视频预测和相机布局仍是限制；LLM速度对比有不同关节速度上限；八tap未做消融。",
+ "alpha":"alphaXiv zh工具不可访问，未取得中文AI Overview；本篇为项目原文提炼。",
+ "inference":"固定checkpoint比较联合去噪、缓存一次、屏蔽未来三路径，联合测成功、延迟及真实/想象未来读出误差。",
+ "availability":"已确认官方GitHub及Apache-2.0许可证，README列出模型与量化变体；未核查权重文件或实现。",
+ "retrieved_at":"2026-12-05T07:02:16+08:00","alphaxiv_checked_at":"2026-12-05T07:02:16+08:00","alphaxiv_language":null,"alphaxiv_status":"zh入口工具不可访问","pdf_sha256":"a2adf2013439f423fd099c1da66cf6c66cf0c9f314fd67c131dd0e875798bb52",
+ "figures":[{"kind":"pdf_crop","file":"assets/method.png","source":"https://arxiv.org/pdf/2612.04352v1","version":"v1","figure_number":1,"page":5,"box_pt":[67.5,65,542.5,265],"captured_at":"2026-12-05T07:02:16+08:00","asset_sha256":"69d163cdf03182a29403ca54897525c96343b8e6ef594efb23cb96a31ae75d8e","visual_check":"已目视核查"}]
+}

@@ -743,6 +743,12 @@
     "alphaxiv_status": "zh入口不可访问，未取得AI Overview正文"
   },
   {
+    "id":"2612.01901","short":"CueBridge-WAM","title":"CueBridge-WAM: Learning to Follow Human Demonstrations from Robot-Derived Task Contexts","date":"2026-12-01","arxiv":"https://arxiv.org/abs/2612.01901v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.01901","version":"v1","first_archived":"2026-12-05","directory":"papers/2612.01901-CueBridge-WAM","update_type":"first_publication"
+  },
+  {
     "id":"2612.02020","short":"WAM-SSIL","title":"World Action Models Are Strong Semi-Supervised Imitation Learners","date":"2026-12-01","tags":["WAM","semi-supervised-imitation","video-only"],"arxiv":"https://arxiv.org/abs/2612.02020v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.02020","version":"v1","first_archived":"2026-12-04","directory":"papers/2612.02020-WAM-SSIL","update_type":"first_publication"
+  },
+  {
+    "id":"2612.04352","short":"Praxis-1","title":"Praxis-1: From Video Pretraining to Robot Control","date":"2026-12-03","arxiv":"https://arxiv.org/abs/2612.04352v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.04352","version":"v1","first_archived":"2026-12-05","directory":"papers/2612.04352-Praxis-1","update_type":"first_publication"
   }
 ]

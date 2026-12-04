@@ -1,0 +1,16 @@
+{
+ "id":"2612.01901","short":"CueBridge-WAM","title":"CueBridge-WAM: Learning to Follow Human Demonstrations from Robot-Derived Task Contexts","directory":"papers/2612.01901-CueBridge-WAM","version":"v1","date":"2026-12-01","submitted_at":"2026-12-01T22:25:12+08:00","first_archived":"2026-12-05","update_type":"first_publication","tags":["WAM","human-demonstration","context-transfer","RACT"],
+ "arxiv":"https://arxiv.org/abs/2612.01901v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.01901",
+ "read":"选读HTML第3—4节、表1—4，核对PDF第4页图2；未读完全文，未核查代码。",
+ "abstract":"从机器人执行构造六类任务上下文，以共享memory条件化视频/动作，使用RACT和遮蔽响应anchoring促进人类示范条件迁移。",
+ "intro":"能否通过机器人派生的任务表达学习读取训练配对中未见的人类示范？",
+ "method":"机器人轨迹→bbox/mask/目标图/轨迹/教程/示范→共享task-context memory→视频动作预测；一种上下文虚拟更新，在另一上下文评价，并锚定masked-context响应。",
+ "design":"RACT作用于共享跨注意LoRA参数；source/query可来自不同执行；推理上下文固定且不更新参数。",
+ "evidence":"RoboTwin clean、5个unseen/3个seen任务，人类示范56%/90%；RACT整体58.5%→65.2%。每模型126次真机rollout，有/无anchoring成功44.4%/41.3%、目标对不一致34.9%/41.3%。",
+ "limits":"仿真人类示范由HumanGen生成，输入条件和聚合协议有别，不能当作同设置排行榜；真机任务有限，未验证任意人类录像或新本体。",
+ "alpha":"alphaXiv zh工具不可访问，未取得中文AI Overview；本篇为项目原文提炼。",
+ "inference":"固定数据与上下文，对比混合训练、跨上下文更新、加anchoring，测同场景目标切换成功及配对一致性。",
+ "availability":"原文公开；代码、权重及RoboCue实际下载状态未核实。",
+ "retrieved_at":"2026-12-05T07:02:16+08:00","alphaxiv_checked_at":"2026-12-05T07:02:16+08:00","alphaxiv_language":null,"alphaxiv_status":"zh入口工具不可访问","pdf_sha256":"6788c21e3bf9e5fc417e2e44da16528f3104cbf01575df4ffc46de49eb99c4d7",
+ "figures":[{"kind":"pdf_crop","file":"assets/method.png","source":"https://arxiv.org/pdf/2612.01901v1","version":"v1","figure_number":2,"page":4,"box_pt":[52.5,65,555,337.5],"captured_at":"2026-12-05T07:02:16+08:00","asset_sha256":"b52d522ffce044f54175a73db5b428c06652d7b19820e12e2962db137b1010d0","visual_check":"已目视核查"}]
+}

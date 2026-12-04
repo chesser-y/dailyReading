@@ -6,6 +6,8 @@
 
 ## 最新阅读
 
+[2026-12-05 日报](reports/2026/12/05.md)：补读Praxis-1与CueBridge-WAM，分别定位未来预测瓶颈与任务上下文迁移；新增Next-WAM待查线索。
+
 [2026-12-04 日报](reports/2026/12/04.md)：恢复归档，新增WAM半监督模仿学习；11-26以来区间及6项候选仍待补查，成功边界未推进。
 
 [2026-11-26 日报](reports/2026/11/26.md)本期未筛到需要新增归档的 VLA/WAM 或统一动作预测工作，继续补查近期原始来源。
@@ -85,7 +87,9 @@
 - [2611.22584 · InteractVLA](papers/2611.22584-InteractVLA/README.md)
 - [2611.24482 · LAPIS](papers/2611.24482-LAPIS/README.md)
 - [2611.25656 · A2-VLA](papers/2611.25656-A2-VLA/README.md)
+- [2612.01901 · CueBridge-WAM](papers/2612.01901-CueBridge-WAM/README.md)
 - [2612.02020 · WAM-SSIL](papers/2612.02020-WAM-SSIL/README.md)
+- [2612.04352 · Praxis-1](papers/2612.04352-Praxis-1/README.md)
 
 [按arXiv号浏览全部论文](papers/README.md)
 
