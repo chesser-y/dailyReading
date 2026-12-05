@@ -6,6 +6,8 @@
 
 ## 最新阅读
 
+[2026-12-06 日报](reports/2026/12/06.md)：详读Next-WAM的三专家、未来latent掩码及Reason/Act控制；检索发现SageVLA-A2与SuGA摘要线索。
+
 [2026-12-05 日报](reports/2026/12/05.md)：补读Praxis-1与CueBridge-WAM，分别定位未来预测瓶颈与任务上下文迁移；新增Next-WAM待查线索。
 
 [2026-12-04 日报](reports/2026/12/04.md)：恢复归档，新增WAM半监督模仿学习；11-26以来区间及6项候选仍待补查，成功边界未推进。
@@ -90,6 +92,7 @@
 - [2612.01901 · CueBridge-WAM](papers/2612.01901-CueBridge-WAM/README.md)
 - [2612.02020 · WAM-SSIL](papers/2612.02020-WAM-SSIL/README.md)
 - [2612.04352 · Praxis-1](papers/2612.04352-Praxis-1/README.md)
+- [2612.05971 · Next-WAM](papers/2612.05971-Next-WAM/README.md)
 
 [按arXiv号浏览全部论文](papers/README.md)
 

@@ -1,0 +1,18 @@
+{
+ "id":"2612.05971","short":"Next-WAM","title":"Next-WAM: Any-to-any World Action Model for Robotic Manipulation","directory":"papers/2612.05971-Next-WAM","version":"v1","date":"2026-12-03","submitted_at":"2026-12-03T23:56:28+08:00","first_archived":"2026-12-06","update_type":"first_publication","tags":["WAM","unified-multimodal","MoT","text-reasoning","flow-matching"],
+ "arxiv":"https://arxiv.org/abs/2612.05971v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.05971",
+ "read":"选读PDF第3—8页方法、主实验与消融及第14页优化结果；未读完全文，未核查代码。",
+ "abstract":"三个MoT专家统一理解、未来预测和动作生成。动作token屏蔽未来图像latent，保留训练辅助监督并在动作推理跳过未来生成；Reason/Act动态维护子任务文本。",
+ "intro":"如何同时建模任务理解、未来预测和连续控制，并控制动作推理成本？",
+ "method":"语言/图像历史/状态→理解、生成、动作三个独立参数专家→结构化attention共享语义和当前图像信息→Reason/Act更新子任务、10步flow生成动作块，执行前缀再规划。",
+ "design":"动作可读理解token、当前图像latent与动作，不读未来latent；VAE冻结，其余参数训练；动作专家约382M；上下文KV缓存和CUDA Graph优化。",
+ "evidence":"LIBERO原示范、每任务50rollout平均98.4%；移除图像损失96.4%，IDM variant97.3%；LIBERO-Plus直接迁移72.5%；真机每设置10次，条件抓取70%、补货约63%。",
+ "limits":"无额外具身预训练不等于从零训练；LIBERO-Plus基线及指令协议未独立复核；真机20/30次任务族试验规模小。开放实现与权重未核实。",
+ "alpha":"alphaXiv zh工具不可访问，中文AI Overview未取得；本篇为项目原文提炼。",
+ "inference":"固定底座/数据，交叉比较未来attention路径与标签比例，测闭环成功、延迟及真实/想象未来动作误差；对子任务文字做静态/动态消融。",
+ "availability":"原文承诺代码与checkpoint将公开；本次未核实到官方发布入口，不能标为已开源。",
+ "retrieved_at":"2026-12-06T06:56:12+08:00","alphaxiv_checked_at":"2026-12-06T06:56:12+08:00","alphaxiv_language":null,"alphaxiv_status":"zh入口工具不可访问","pdf_sha256":"f6ee0487e45414eddd1b427a17b7447b288d4ca43f4958b2c52d26bb0f46d709",
+ "figures":[
+ {"kind":"pdf_crop","file":"assets/method.png","source":"https://arxiv.org/pdf/2612.05971v1","version":"v1","figure_number":2,"page":4,"box_pt":[55,67.5,565,365],"captured_at":"2026-12-06T06:56:12+08:00","asset_sha256":"993debfd02391455457e705ac1e6499b903ff05ab4560a645c4bdffc66a53bae","visual_check":"已目视核查"},
+ {"kind":"pdf_crop","file":"assets/attention.png","source":"https://arxiv.org/pdf/2612.05971v1","version":"v1","figure_number":3,"page":5,"box_pt":[55,65,300,285],"captured_at":"2026-12-06T06:56:12+08:00","asset_sha256":"c180b7fea80757ea5abf785dac3db47ba805ee32bcef3c20bd27120401c80263","visual_check":"已目视核查"}]
+}

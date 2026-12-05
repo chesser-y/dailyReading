@@ -50,3 +50,4 @@
 - [2612.01901 · CueBridge-WAM](2612.01901-CueBridge-WAM/README.md) — CueBridge-WAM: Learning to Follow Human Demonstrations from Robot-Derived Task Contexts
 - [2612.02020 · WAM-SSIL](2612.02020-WAM-SSIL/README.md) — World Action Models Are Strong Semi-Supervised Imitation Learners
 - [2612.04352 · Praxis-1](2612.04352-Praxis-1/README.md) — Praxis-1: From Video Pretraining to Robot Control
+- [2612.05971 · Next-WAM](2612.05971-Next-WAM/README.md) — Next-WAM: Any-to-any World Action Model for Robotic Manipulation

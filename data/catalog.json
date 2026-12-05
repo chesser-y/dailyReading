@@ -750,5 +750,8 @@
   },
   {
     "id":"2612.04352","short":"Praxis-1","title":"Praxis-1: From Video Pretraining to Robot Control","date":"2026-12-03","arxiv":"https://arxiv.org/abs/2612.04352v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.04352","version":"v1","first_archived":"2026-12-05","directory":"papers/2612.04352-Praxis-1","update_type":"first_publication"
+  },
+  {
+    "id":"2612.05971","short":"Next-WAM","title":"Next-WAM: Any-to-any World Action Model for Robotic Manipulation","date":"2026-12-03","arxiv":"https://arxiv.org/abs/2612.05971v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.05971","version":"v1","first_archived":"2026-12-06","directory":"papers/2612.05971-Next-WAM","update_type":"first_publication","tags":["WAM","MoT","unified-multimodal","text-reasoning"]
   }
 ]
