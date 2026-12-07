@@ -6,6 +6,8 @@
 
 ## 最新阅读
 
+[2026-12-07 日报](reports/2026/12/07.md)：详读SuGA的任务—噪声联合采样与模块梯度门控；新增DexUnity摘要候选。旧区间仍待补查。
+
 [2026-12-06 日报](reports/2026/12/06.md)：详读Next-WAM的三专家、未来latent掩码及Reason/Act控制；检索发现SageVLA-A2与SuGA摘要线索。
 
 [2026-12-05 日报](reports/2026/12/05.md)：补读Praxis-1与CueBridge-WAM，分别定位未来预测瓶颈与任务上下文迁移；新增Next-WAM待查线索。
@@ -93,6 +95,7 @@
 - [2612.02020 · WAM-SSIL](papers/2612.02020-WAM-SSIL/README.md)
 - [2612.04352 · Praxis-1](papers/2612.04352-Praxis-1/README.md)
 - [2612.05971 · Next-WAM](papers/2612.05971-Next-WAM/README.md)
+- [2612.06289 · SuGA](papers/2612.06289-SuGA/README.md)
 
 [按arXiv号浏览全部论文](papers/README.md)
 

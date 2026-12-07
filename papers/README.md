@@ -51,3 +51,4 @@
 - [2612.02020 · WAM-SSIL](2612.02020-WAM-SSIL/README.md) — World Action Models Are Strong Semi-Supervised Imitation Learners
 - [2612.04352 · Praxis-1](2612.04352-Praxis-1/README.md) — Praxis-1: From Video Pretraining to Robot Control
 - [2612.05971 · Next-WAM](2612.05971-Next-WAM/README.md) — Next-WAM: Any-to-any World Action Model for Robotic Manipulation
+- [2612.06289 · SuGA](2612.06289-SuGA/README.md) — SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning

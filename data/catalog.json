@@ -753,5 +753,8 @@
   },
   {
     "id":"2612.05971","short":"Next-WAM","title":"Next-WAM: Any-to-any World Action Model for Robotic Manipulation","date":"2026-12-03","arxiv":"https://arxiv.org/abs/2612.05971v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.05971","version":"v1","first_archived":"2026-12-06","directory":"papers/2612.05971-Next-WAM","update_type":"first_publication","tags":["WAM","MoT","unified-multimodal","text-reasoning"]
+  },
+  {
+    "id":"2612.06289","short":"SuGA","title":"SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning","date":"2026-12-04","arxiv":"https://arxiv.org/abs/2612.06289v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.06289","version":"v1","first_archived":"2026-12-07","directory":"papers/2612.06289-SuGA","update_type":"first_publication","tags":["post-training","multi-task","gradient-alignment","flow-matching","LoRA"],"alphaxiv_status":"zh入口不可访问，未取得中文AI Overview"
   }
 ]

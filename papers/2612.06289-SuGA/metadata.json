@@ -1,0 +1,16 @@
+{
+ "id":"2612.06289","short":"SuGA","title":"SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning","directory":"papers/2612.06289-SuGA","version":"v1","date":"2026-12-04","submitted_at":"2026-12-04T02:55:48+08:00","first_archived":"2026-12-07","update_type":"first_publication","tags":["post-training","multi-task","gradient-alignment","flow-matching","LoRA"],
+ "arxiv":"https://arxiv.org/abs/2612.06289v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.06289","extra_sources":["https://yuliangguo.github.io/suga/"],
+ "read":"选读HTML第3—5节、图2—3及表1—5和作者项目页；PDF尾部不完整未成功解析，未读完全文或核查代码。",
+ "intro":"跨任务更新在不同动作噪声阶段、不同模块为何会从协同变冲突？",
+ "abstract":"SuGA周期测量task×task×noise×module梯度对齐，联合调度任务/噪声采样，再以模块主干梯度gate和task-routed LoRA隔离冲突。",
+ "method":"多任务训练/固定验证划分→周期梯度probe→带KL正则和一阶不退化约束的joint sampler→模块gate缩放主干梯度，LoRA保留任务容量→原flow目标训练和策略执行。",
+ "design":"默认8个flow分位bin、每2000步探针；对齐张量同时驱动前向sampling和反向gating；协同任务可仅启用零新增参数控制器。",
+ "evidence":"ABC-Sim π0.5+RTC MT49.0%、SuGA58.0%、ST62.8%；RoboTwin五任务XR-1随机场景53.0%→65.8%；ABC-Real每任务20次严格成功π0.5+RTC20.0%→55.0%、XR-1+RTC55.0%→66.7%。",
+ "limits":"一阶损失不退化不等于闭环成功保证；probe成本随任务×bin增长；π0.5真机仍低于独立专家；PDF失败，代码和开放资源未核实。",
+ "alpha":"alphaXiv zh工具不可访问，中文AI Overview未取得；本篇为项目原文提炼。",
+ "inference":"两任务小实验比较均匀、task-only、task×noise和模块gate，测逐模块/噪声冲突、验证损失及闭环成功，验证一阶代理。",
+ "availability":"原文HTML与作者项目页可访问；未核实到官方代码、权重和数据入口。",
+ "retrieved_at":"2026-12-07T11:00:52+08:00","alphaxiv_checked_at":"2026-12-07T11:00:52+08:00","alphaxiv_language":null,"alphaxiv_status":"zh入口工具不可访问","pdf_sha256":null,"pdf_status":"download_truncated_EOF_missing",
+ "figures":[{"kind":"arxiv_html_figure","file":"assets/method.png","source":"https://arxiv.org/html/2612.06289v1/figure3_adaptive_sampling.png","version":"v1","figure_number":3,"captured_at":"2026-12-07T11:00:52+08:00","source_image_sha256":"4f2de0ead6a0e8e00012f97caf2d9648a40310ecf1c6967e00b594868fa2e847","visual_check":"已目视核查，官方原图未裁剪"}]
+}
