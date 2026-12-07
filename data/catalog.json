@@ -743,6 +743,12 @@
     "alphaxiv_status": "zh入口不可访问，未取得AI Overview正文"
   },
   {
+    "id":"2612.01411","short":"DexUnity","title":"DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation","date":"2026-12-01","arxiv":"https://arxiv.org/abs/2612.01411v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.01411","version":"v1","first_archived":"2026-12-08","directory":"papers/2612.01411-DexUnity","update_type":"first_publication","tags":["world-model","dexterous-manipulation","cross-embodiment","geometric-action"],"alphaxiv_status":"工具不可访问，中文版未取得"
+  },
+  {
+    "id":"2612.01719","short":"DyWAM","title":"DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation","date":"2026-12-01","arxiv":"https://arxiv.org/abs/2612.01719v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.01719","version":"v1","first_archived":"2026-12-08","directory":"papers/2612.01719-DyWAM","update_type":"first_publication","tags":["WAM","dynamic-computation","inference-efficiency","LoRA"],"alphaxiv_status":"工具不可访问，中文版未取得"
+  },
+  {
     "id":"2612.01901","short":"CueBridge-WAM","title":"CueBridge-WAM: Learning to Follow Human Demonstrations from Robot-Derived Task Contexts","date":"2026-12-01","arxiv":"https://arxiv.org/abs/2612.01901v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.01901","version":"v1","first_archived":"2026-12-05","directory":"papers/2612.01901-CueBridge-WAM","update_type":"first_publication"
   },
   {

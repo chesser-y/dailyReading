@@ -1,0 +1,17 @@
+{
+ "id":"2612.01719","short":"DyWAM","title":"DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation","directory":"papers/2612.01719-DyWAM","version":"v1","date":"2026-12-01","submitted_at":"2026-12-01T20:56:39+08:00","first_archived":"2026-12-08","update_type":"first_publication","tags":["WAM","dynamic-computation","inference-efficiency","LoRA","flow-matching"],
+ "arxiv":"https://arxiv.org/abs/2612.01719v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.01719",
+ "read":"选读HTML方法、实验、局限和真机附录；PDF第3、7、10、16页方法图、主表、消融和真机条件回查。未读完47页全文、未核查实现。",
+ "intro":"动作生成是否需要每一步、每个世界token都重新想象？",
+ "abstract":"四个轻量router层级决策整步、世界分支与世界token计算；以动作偏差和计算成本训练，LoRA适配缓存与稀疏输入，保留动作对世界信息的访问。",
+ "method":"图像、状态、指令→整步flow复用/世界K-V缓存/稀疏attention与FFN→按需更新世界并预测动作块→执行后重新观测。",
+ "design":"主干冻结，前三router用离散score-function梯度，FFN掩码用flow loss和straight-through；rank-16 LoRA部署前合并，需要后训练。",
+ "evidence":"OpenWAM×LIBERO SR99.25→98.85%，Transformer TF/episode512.4→46.1；真机ALOHA单任务20次/model，成功9→13次，中位chunk延迟353→175 ms。",
+ "limits":"FLOPs排除VAE/text encoder，不能等同系统加速；真机单任务小样本；省每chunk计算可能延长episode；底座仍按密集计算预训练。",
+ "alpha":"alphaXiv zh工具不可访问，中文版AI Overview未取得；本文为本项目原文提炼。",
+ "inference":"同一WAM比较固定和学习世界刷新，分自由运动、接触与纠错阶段报告成功、整任务成本和延迟，检验何时世界信息不可省。",
+ "availability":"原论文可读；本次未核实官方代码、权重或数据入口，未核查实现。",
+ "retrieved_at":"2026-12-08T07:07:03+08:00","alphaxiv_checked_at":"2026-12-08T07:04:00+08:00","alphaxiv_language":null,"alphaxiv_status":"工具不可访问，中文Overview未取得",
+ "pdf_sha256":"3eb4c5a816a543dfe1df64fc9f513245abdd5102bb48fc328136b7e627edb91d",
+ "figures":[{"kind":"pdf_crop","file":"assets/method.png","source":"https://arxiv.org/pdf/2612.01719v1","version":"v1","figure_number":2,"page":3,"box_pt":[66,64,548,274],"captured_at":"2026-12-08T07:09:59+08:00","asset_sha256":"fed59da8cdb6fa2bea911e8d3db5433fba40bee464e25179318e4dc84efd64a9","visual_check":"已逐张目视核查原文方法图及两张自写卡片，图注与内容完整可读"}]
+}

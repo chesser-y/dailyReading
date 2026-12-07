@@ -6,6 +6,8 @@
 
 ## 最新阅读
 
+[2026-12-08 日报](reports/2026/12/08.md)：详读DexUnity的跨本体几何动作条件与DyWAM的按需世界计算；新增CarryQ、DOLA、FAR-1待读线索。
+
 [2026-12-07 日报](reports/2026/12/07.md)：详读SuGA的任务—噪声联合采样与模块梯度门控；新增DexUnity摘要候选。旧区间仍待补查。
 
 [2026-12-06 日报](reports/2026/12/06.md)：详读Next-WAM的三专家、未来latent掩码及Reason/Act控制；检索发现SageVLA-A2与SuGA摘要线索。
@@ -91,6 +93,8 @@
 - [2611.22584 · InteractVLA](papers/2611.22584-InteractVLA/README.md)
 - [2611.24482 · LAPIS](papers/2611.24482-LAPIS/README.md)
 - [2611.25656 · A2-VLA](papers/2611.25656-A2-VLA/README.md)
+- [2612.01411 · DexUnity](papers/2612.01411-DexUnity/README.md)
+- [2612.01719 · DyWAM](papers/2612.01719-DyWAM/README.md)
 - [2612.01901 · CueBridge-WAM](papers/2612.01901-CueBridge-WAM/README.md)
 - [2612.02020 · WAM-SSIL](papers/2612.02020-WAM-SSIL/README.md)
 - [2612.04352 · Praxis-1](papers/2612.04352-Praxis-1/README.md)

@@ -47,6 +47,8 @@
 - [2611.22584 · InteractVLA](2611.22584-InteractVLA/README.md) — InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation
 - [2611.24482 · LAPIS](2611.24482-LAPIS/README.md) — Latent Action Policies from Suboptimal Data
 - [2611.25656 · A2-VLA](2611.25656-A2-VLA/README.md) — A²-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery
+- [2612.01411 · DexUnity](2612.01411-DexUnity/README.md) — DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation
+- [2612.01719 · DyWAM](2612.01719-DyWAM/README.md) — DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation
 - [2612.01901 · CueBridge-WAM](2612.01901-CueBridge-WAM/README.md) — CueBridge-WAM: Learning to Follow Human Demonstrations from Robot-Derived Task Contexts
 - [2612.02020 · WAM-SSIL](2612.02020-WAM-SSIL/README.md) — World Action Models Are Strong Semi-Supervised Imitation Learners
 - [2612.04352 · Praxis-1](2612.04352-Praxis-1/README.md) — Praxis-1: From Video Pretraining to Robot Control

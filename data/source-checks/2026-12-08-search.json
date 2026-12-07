@@ -1,0 +1,14 @@
+{
+ "checked_at":"2026-12-08T07:07:03+08:00","attempted_from":"2026-11-26T06:58:42+08:00","overlap_from":"2026-12-01T07:07:03+08:00","status":"partial_coverage","success_boundary_advanced":false,
+ "keywords":["vision language action","world action model","robot foundation model","action tokenization","latent action","flow matching robot policy","generalist manipulation policy","cross embodiment generalization","robot post-training","unified multimodal action prediction"],
+ "selected":[
+  {"id":"2612.01411","version":"v1","update_type":"first_publication","source":"https://arxiv.org/abs/2612.01411v1","project":"https://griseo-cyber.github.io/DexUnity/","read":"HTML方法、实验、局限、附录手部指标；PDF第4、7—8页回查","resources":"Code和Weights按钮Coming soon；数据入口未核实","alphaxiv_zh":"https://www.alphaxiv.org/zh/abs/2612.01411","alphaxiv_status":"工具不可访问，中文Overview未取得"},
+  {"id":"2612.01719","version":"v1","update_type":"first_publication","source":"https://arxiv.org/abs/2612.01719v1","read":"HTML方法、实验、局限和真机附录；PDF第3、7、10、16页回查","resources":"未核实作者代码、权重或数据发布入口，搜索同名DyWaM-Net为无关医学项目，已排除","alphaxiv_zh":"https://www.alphaxiv.org/zh/abs/2612.01719","alphaxiv_status":"工具不可访问，中文Overview未取得"}
+ ],
+ "candidates":[
+  {"id":"2611.35389","title":"CarryQ: Temporal Error Compensation for Robot Action Tokenization","source":"https://arxiv.org/abs/2611.35389v1","version":"v1","first_published_at":"2026-11-26T09:20:06+08:00","read":"仅原文摘要与提交历史","status":"待方法、闭环实验与资源核查"},
+  {"id":"2612.06391","title":"DOLA: Latent Action Representation Learning from Delta Observations","source":"https://arxiv.org/abs/2612.06391v1","version":"v1","first_published_at":"2026-12-04T02:59:00+08:00","read":"仅原文摘要与提交历史","status":"待方法、跨本体协议与开放实现核查"},
+  {"id":"2612.06623","title":"FAR-1: a robotics-native omni-model","source":"https://arxiv.org/abs/2612.06623v1","version":"v1","first_published_at":"2026-12-04T07:14:20+08:00","read":"仅原文摘要与提交历史","status":"待动作建模细节、实验与开放资源核查"}
+ ],
+ "remaining":"11-26以后新增、重要修订和官方代码/权重/数据首次发布未完整覆盖；既有pending候选仍待补读；保留成功边界，不能据搜索未命中推断没有更新。"
+}

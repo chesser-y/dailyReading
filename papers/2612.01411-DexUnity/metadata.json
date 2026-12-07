@@ -1,0 +1,17 @@
+{
+ "id":"2612.01411","short":"DexUnity","title":"DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation","directory":"papers/2612.01411-DexUnity","version":"v1","date":"2026-12-01","submitted_at":"2026-12-01T17:44:25+08:00","first_archived":"2026-12-08","update_type":"first_publication","tags":["world-model","dexterous-manipulation","cross-embodiment","geometric-action","video-prediction"],
+ "arxiv":"https://arxiv.org/abs/2612.01411v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.01411","extra_sources":["https://griseo-cyber.github.io/DexUnity/"],
+ "read":"选读HTML第3—5节、结论与附录B.3；PDF第4、7—8页回查方法图、主结果与消融；核对作者项目页，未读完全文或核查实现。",
+ "intro":"不同手部本体的数值动作如何对齐视频中的精细几何与接触？",
+ "abstract":"MANO/URDF轨迹渲染为相机对齐的手部视频，经共享冻结VAE形成动作latent，与目标视频latent空间拼接及共享RoPE；人类预训练后混合机器人与人类replay。",
+ "method":"初帧、候选手轨迹、相机、文本→几何渲染与VAE→并排latent联合注意力、相机射线条件→flow matching生成未来视频；不直接输出控制动作。",
+ "design":"条件注入机制0新增参数不等于0计算；空间拼接增加token。动作与目标位置共享局部RoPE，相机Plücker特征复制注入两块token。",
+ "evidence":"EgoDex 100测试视频：InterDyn MPJPE35.59→17.37 mm；受控Wan2.2-5B消融60段视频：数值cross-attention37.19、视觉channel23.05、空间拼接20.55 mm。VITRA少样本为视频预测评测。",
+ "limits":"未验证闭环策略收益；依赖几何、相机和重定向；固定时域，物体可能变形或身份漂移；手部指标来自HaMeR重建。",
+ "alpha":"alphaXiv zh工具不可访问，中文版AI Overview未取得；本文为本项目原文提炼。",
+ "inference":"先检验几何预测能否提升候选动作的接触成败排序，再测试闭环规划，不只比较PSNR。",
+ "availability":"作者项目页Code和Weights为Coming soon；数据入口未核实，未核查实现。",
+ "retrieved_at":"2026-12-08T07:07:03+08:00","alphaxiv_checked_at":"2026-12-08T07:04:00+08:00","alphaxiv_language":null,"alphaxiv_status":"工具不可访问，中文Overview未取得",
+ "pdf_sha256":"3c9faa1ee1eb50d87d062b9f1ca3090f065ac9a01eb9d664766dc72361388c96",
+ "figures":[{"kind":"pdf_crop","file":"assets/method.png","source":"https://arxiv.org/pdf/2612.01411v1","version":"v1","figure_number":2,"page":4,"box_pt":[54,70,558,365],"captured_at":"2026-12-08T07:09:58+08:00","asset_sha256":"0ab5325067fd20eb0b31a90db11774cc4fa2dc47e869dbc6a91981cfe48b59e5","visual_check":"已逐张目视核查原文方法图及两张自写卡片，图注与内容完整可读"}]
+}
