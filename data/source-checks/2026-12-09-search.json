@@ -1,0 +1,10 @@
+{
+ "checked_at":"2026-12-09T07:05:06+08:00","attempted_from":"2026-11-26T06:58:42+08:00","overlap_from":"2026-12-02T07:05:06+08:00","status":"partial_coverage","success_boundary_advanced":false,
+ "keywords":["vision language action","world action model","action conditioned video prediction","latent action","robot foundation model","flow matching robot policy","cross embodiment","robot post-training","unified multimodal action"],
+ "selected":[
+  {"id":"2611.35389","version":"v1","update_type":"first_publication_backfill","source":"https://arxiv.org/abs/2611.35389v1","code":"https://github.com/NEBULIS-Lab/CarryQ","code_commit":"e91d7b45a3f4acf467638a465c91a9e4ba035956","code_read":"README、MIT许可证、src/carryq/quantization.py标量函数局部静态核查；未运行","code_release_date":"未核实；创建/push时间不等同首次公开时间","project_status":"HTTP返回无可读正文，GitHub仓库可读","alphaxiv":"https://www.alphaxiv.org/zh/abs/2611.35389","alphaxiv_status":"工具不可访问，中文版未取得"},
+  {"id":"2612.06391","version":"v1","update_type":"first_publication","source":"https://arxiv.org/abs/2612.06391v1","read":"方法、主要实验与PDF表10计划筛选统计；未完整阅读全文","project":"https://dola-ssl.github.io/","resources":"项目页按钮Coming soon，代码/权重/数据未取得","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.06391","alphaxiv_status":"工具不可访问，中文版未取得"}
+ ],
+ "discovery_only":[{"id":"2612.03325","title":"Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models","source":"https://arxiv.org/abs/2612.03325","read":"搜索返回的arXiv摘要线索，未核对全文或版本历史"},{"id":"2612.05625","title":"Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval","source":"https://arxiv.org/abs/2612.05625","read":"搜索返回的arXiv摘要线索，未核对全文或版本历史"}],
+ "remaining":"11-26以来新增论文、重要修订和官方代码/权重/数据发布仍未系统补齐；保留pending_interval与成功边界，不能把检索未命中表述成没有进展。"
+}

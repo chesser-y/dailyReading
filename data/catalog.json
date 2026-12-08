@@ -743,6 +743,9 @@
     "alphaxiv_status": "zh入口不可访问，未取得AI Overview正文"
   },
   {
+    "id":"2611.35389","short":"CarryQ","title":"CarryQ: Temporal Error Compensation for Robot Action Tokenization","date":"2026-11-26","arxiv":"https://arxiv.org/abs/2611.35389v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2611.35389","version":"v1","first_archived":"2026-12-09","directory":"papers/2611.35389-CarryQ","update_type":"first_publication_backfill","tags":["action-tokenization","residual-feedback","precision-manipulation"],"alphaxiv_status":"工具不可访问，中文版未取得"
+  },
+  {
     "id":"2612.01411","short":"DexUnity","title":"DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation","date":"2026-12-01","arxiv":"https://arxiv.org/abs/2612.01411v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.01411","version":"v1","first_archived":"2026-12-08","directory":"papers/2612.01411-DexUnity","update_type":"first_publication","tags":["world-model","dexterous-manipulation","cross-embodiment","geometric-action"],"alphaxiv_status":"工具不可访问，中文版未取得"
   },
   {
@@ -762,5 +765,8 @@
   },
   {
     "id":"2612.06289","short":"SuGA","title":"SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning","date":"2026-12-04","arxiv":"https://arxiv.org/abs/2612.06289v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.06289","version":"v1","first_archived":"2026-12-07","directory":"papers/2612.06289-SuGA","update_type":"first_publication","tags":["post-training","multi-task","gradient-alignment","flow-matching","LoRA"],"alphaxiv_status":"zh入口不可访问，未取得中文AI Overview"
+  },
+  {
+    "id":"2612.06391","short":"DOLA","title":"DOLA: Latent Action Representation Learning from Delta Observations","date":"2026-12-04","arxiv":"https://arxiv.org/abs/2612.06391v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.06391","version":"v1","first_archived":"2026-12-09","directory":"papers/2612.06391-DOLA","update_type":"first_publication","tags":["latent-action","delta-observation","cross-embodiment","video-plan-execution"],"alphaxiv_status":"工具不可访问，中文版未取得"
   }
 ]

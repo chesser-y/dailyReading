@@ -1,0 +1,17 @@
+{
+ "id":"2612.06391","short":"DOLA","title":"DOLA: Latent Action Representation Learning from Delta Observations","directory":"papers/2612.06391-DOLA","version":"v1","date":"2026-12-04","submitted_at":"2026-12-04T02:59:00+08:00","first_archived":"2026-12-09","update_type":"first_publication","tags":["latent-action","delta-observation","JEPA","cross-embodiment","video-plan-execution"],
+ "arxiv":"https://arxiv.org/abs/2612.06391v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.06391","extra_sources":["https://dola-ssl.github.io/"],
+ "read":"选读HTML第2—3节；PDF第3、7—9、23页方法图、跨本体、真机、消融和计划筛选统计回查；项目页状态核对，未读完全文、未核查实现。",
+ "intro":"latent action如何保留可解码控制信息，并在新任务与本体之间迁移？",
+ "abstract":"学习视觉embedding的时间差分，经双向IDM得到latent action，以自回归FDM预测未来embedding及有标签动作grounding联合训练；冻结后用于latent策略或视频计划解码。",
+ "method":"连续图像→共同学习的编码器→差分embedding→双向IDM latent→线性动作头；FDM提供表征训练，部署latent策略或对已生成未来计划解码。",
+ "design":"默认8步上下文与重叠聚合；动作grounding标签预算因基准不同，LIBERO 90全标注，不能声称所有实验仅5%标签。",
+ "evidence":"UR5e Stack 100次闭环：UR5e-only50%，加Panda72%，DreamDojo co-training64%；真机已筛选计划21/25成功，为获得25计划共327次视频生成。",
+ "limits":"不能将无目标任务动作标签等同无动作grounding；真机率以接受计划为分母且开环执行；计划筛选与IDM误差仍限制端到端能力。",
+ "alpha":"alphaXiv zh不可访问，中文AI Overview未取得；本文为本项目原文提炼。",
+ "inference":"同编码器/标签预算消融delta输入，联合测probe和策略成功；视频执行同时记录生成次数、计划接受率及接受后的执行率。",
+ "availability":"项目页PDF/arXiv/Code按钮为Coming soon，arXiv论文已可读；代码、权重、数据下载入口未核实，未核查实现。",
+ "retrieved_at":"2026-12-09T07:05:06+08:00","alphaxiv_checked_at":"2026-12-09T07:01:59+08:00","alphaxiv_language":null,"alphaxiv_status":"工具不可访问，中文版未取得",
+ "pdf_sha256":"12bd24eec154eb6accca33d9e74e5e32d090db96121672931cb579666574927a",
+ "figures":[{"kind":"pdf_crop","file":"assets/method.png","source":"https://arxiv.org/pdf/2612.06391v1","version":"v1","figure_number":2,"page":3,"box_pt":[106,76,508,345],"captured_at":"2026-12-09T07:08:15+08:00","asset_sha256":"f47d071ad499b36de3184e46a498defa16bb34a2e9bfab4232bb511e784e6152","visual_check":"原文方法图与两张自写卡片已逐张目视核查，图注完整清晰"}]
+}

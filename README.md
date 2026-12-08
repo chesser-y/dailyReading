@@ -6,6 +6,8 @@
 
 ## 最新阅读
 
+[2026-12-09 日报](reports/2026/12/09.md)：详读DOLA的差分latent action与筛选后视频执行，CarryQ的时序量化残差；局部核查CarryQ公开标量实现。
+
 [2026-12-08 日报](reports/2026/12/08.md)：详读DexUnity的跨本体几何动作条件与DyWAM的按需世界计算；新增CarryQ、DOLA、FAR-1待读线索。
 
 [2026-12-07 日报](reports/2026/12/07.md)：详读SuGA的任务—噪声联合采样与模块梯度门控；新增DexUnity摘要候选。旧区间仍待补查。
@@ -93,6 +95,7 @@
 - [2611.22584 · InteractVLA](papers/2611.22584-InteractVLA/README.md)
 - [2611.24482 · LAPIS](papers/2611.24482-LAPIS/README.md)
 - [2611.25656 · A2-VLA](papers/2611.25656-A2-VLA/README.md)
+- [2611.35389 · CarryQ](papers/2611.35389-CarryQ/README.md)
 - [2612.01411 · DexUnity](papers/2612.01411-DexUnity/README.md)
 - [2612.01719 · DyWAM](papers/2612.01719-DyWAM/README.md)
 - [2612.01901 · CueBridge-WAM](papers/2612.01901-CueBridge-WAM/README.md)
@@ -100,6 +103,7 @@
 - [2612.04352 · Praxis-1](papers/2612.04352-Praxis-1/README.md)
 - [2612.05971 · Next-WAM](papers/2612.05971-Next-WAM/README.md)
 - [2612.06289 · SuGA](papers/2612.06289-SuGA/README.md)
+- [2612.06391 · DOLA](papers/2612.06391-DOLA/README.md)
 
 [按arXiv号浏览全部论文](papers/README.md)
 

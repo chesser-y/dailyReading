@@ -1,0 +1,18 @@
+{
+ "id":"2611.35389","short":"CarryQ","title":"CarryQ: Temporal Error Compensation for Robot Action Tokenization","directory":"papers/2611.35389-CarryQ","version":"v1","date":"2026-11-26","submitted_at":"2026-11-26T09:20:06+08:00","first_archived":"2026-12-09","update_type":"first_publication_backfill","tags":["action-tokenization","residual-feedback","precision-manipulation","closed-loop"],
+ "arxiv":"https://arxiv.org/abs/2611.35389v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2611.35389","extra_sources":["https://nebulis-lab.com/CarryQ/","https://github.com/NEBULIS-Lab/CarryQ"],
+ "read":"选读HTML第4—5节；PDF第3—4、7—8、11、14页回查；README、MIT许可证和固定提交标量编码函数局部静态核查，未读完全文或运行代码。",
+ "intro":"单步动作重建更准，为什么累计运动和插接反而可能更差？",
+ "abstract":"CarryQ在固定码本、解码器和token预算中，将前一步量化残差加到下一动作，促使跨时间误差抵消；chunk/query开始重置，类别通道旁路。",
+ "method":"连续动作序列→加残差→原量化器/解码器→裁剪并携带剩余差值→执行原控制命令；自回归token策略主要用于构造训练标签。",
+ "design":"标量残差半格裁剪；向量码本规则不同；前缀误差界需无饱和/裁剪且仅在编码坐标成立，不保证物理稳定或平滑。",
+ "evidence":"OpenVLA-OFT插接仿真2×120次、8 bits/坐标，S2为37→104/240；π0.5+PiPER每配置50次，4bit连接3→18次，6bit8→21次。",
+ "limits":"回放和闭环分母不同；部分LIBERO配对区间含零；单步及命令差分误差可增大；残差reset与控制坐标影响收益。",
+ "alpha":"alphaXiv zh不可访问，中文版AI Overview未取得；本文为本项目原文提炼。",
+ "inference":"固定策略和执行窗比较逐步MSE、最大前缀偏差与成功率；检验时间误差结构是否比局部重建更能预测执行。",
+ "availability":"MIT公开NumPy库已确认；标量残差函数局部静态核对，未运行；完整实验数据、权重和代码首次公开日期未核实。",
+ "code_check":{"repository":"https://github.com/NEBULIS-Lab/CarryQ","commit":"e91d7b45a3f4acf467638a465c91a9e4ba035956","file":"src/carryq/quantization.py","scope":"标量midpoint/endpoint残差函数静态核对；未运行代码或检查完整评测","license":"MIT","checked_at":"2026-12-09T07:05:06+08:00"},
+ "retrieved_at":"2026-12-09T07:05:06+08:00","alphaxiv_checked_at":"2026-12-09T07:01:59+08:00","alphaxiv_language":null,"alphaxiv_status":"工具不可访问，中文版未取得",
+ "pdf_sha256":"ad27fad2aca076f338a979dff8d839e2cd3c6e2683bb4508e0f62faa4f40531e",
+ "figures":[{"kind":"pdf_crop","file":"assets/method.png","source":"https://arxiv.org/pdf/2611.35389v1","version":"v1","figure_number":4,"page":3,"box_pt":[315,68,562,285],"captured_at":"2026-12-09T07:08:14+08:00","asset_sha256":"e7c8e0f65728c0a123bb3d1711af4824082b42cba4f0f54951763b24b33430f2","visual_check":"原文方法图与两张自写卡片已逐张目视核查，图注完整清晰"}]
+}
