@@ -6,6 +6,8 @@
 
 ## 最新阅读
 
+[2026-12-10 日报](reports/2026/12/10.md)：详读FAR-1统一底座、WorldBind未来latent与TACMI触觉选动作；核对闭环证据、掩码及候选预算边界。
+
 [2026-12-09 日报](reports/2026/12/09.md)：详读DOLA的差分latent action与筛选后视频执行，CarryQ的时序量化残差；局部核查CarryQ公开标量实现。
 
 [2026-12-08 日报](reports/2026/12/08.md)：详读DexUnity的跨本体几何动作条件与DyWAM的按需世界计算；新增CarryQ、DOLA、FAR-1待读线索。
@@ -101,9 +103,12 @@
 - [2612.01901 · CueBridge-WAM](papers/2612.01901-CueBridge-WAM/README.md)
 - [2612.02020 · WAM-SSIL](papers/2612.02020-WAM-SSIL/README.md)
 - [2612.04352 · Praxis-1](papers/2612.04352-Praxis-1/README.md)
+- [2612.05625 · TACMI](papers/2612.05625-TACMI/README.md)
 - [2612.05971 · Next-WAM](papers/2612.05971-Next-WAM/README.md)
 - [2612.06289 · SuGA](papers/2612.06289-SuGA/README.md)
 - [2612.06391 · DOLA](papers/2612.06391-DOLA/README.md)
+- [2612.06623 · FAR-1](papers/2612.06623-FAR-1/README.md)
+- [2612.10297 · WorldBind](papers/2612.10297-WorldBind/README.md)
 
 [按arXiv号浏览全部论文](papers/README.md)
 

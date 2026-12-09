@@ -1,0 +1,13 @@
+{
+ "checked_at":"2026-12-10T06:58:55+08:00","attempted_from":"2026-11-26T06:58:42+08:00","overlap_from":"2026-12-03T06:58:55+08:00","status":"partial_coverage","success_boundary_advanced":false,
+ "keywords":["vision language action","world action model","robot foundation model","latent action","action conditioned video","flow matching robot","robot learning post-training","cross embodiment generalization","action tokenization","unified multimodal robot"],
+ "selected":[
+  {"id":"2612.06623","version":"v1","update_type":"first_publication","source":"https://arxiv.org/abs/2612.06623v1","official":"https://far.amazon/blog/far-1-base/","resources":"已核对amazon-far/far-1-cleaned-benchmarks的README，仅复核标签而非模型/原始数据；模型代码权重未取得"},
+  {"id":"2612.10297","version":"v1","update_type":"first_publication","source":"https://arxiv.org/abs/2612.10297v1","first_published_at":"2026-12-07T12:07:37+08:00","resources":"未核实；已排除同名4D视频合成WorldBind 2612.11686"},
+  {"id":"2612.05625","version":"v1","update_type":"first_publication","source":"https://arxiv.org/abs/2612.05625v1","first_published_at":"2026-12-03T20:58:02+08:00","resources":"官方代码、权重及数据入口未核实"}
+ ],
+ "alphaxiv":{"urls":["https://www.alphaxiv.org/zh/abs/2612.06623","https://www.alphaxiv.org/zh/abs/2612.10297","https://www.alphaxiv.org/zh/abs/2612.05625"],"status":"均工具不可访问，中文版AI Overview正文未取得","language_verified":false},
+ "candidates":[{"id":"2612.09718","title":"DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data","source":"https://arxiv.org/abs/2612.09718v1","version":"v1","first_published_at":"2026-12-06T21:32:44+08:00","read":"仅原文摘要及首发历史"},{"id":"2612.13002","title":"PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience","source":"https://arxiv.org/abs/2612.13002v1","version":"v1","first_published_at":"2026-12-08T19:47:42+08:00","read":"仅原文摘要及首发历史"}],
+ "discovery_only":[{"id":"2612.09653","title":"TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models","source":"https://arxiv.org/abs/2612.09653","read":"搜索返回原文摘要线索，未核对全文和版本"}],
+ "remaining":"11-26以来论文修订和官方资源首次发布仍未完整覆盖；既有积压待补读。成功边界保持不变，不把未检索到解释为没有进展。"
+}

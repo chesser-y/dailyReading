@@ -1,0 +1,17 @@
+{
+ "id":"2612.10297","short":"WorldBind","title":"WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies","directory":"papers/2612.10297-WorldBind","version":"v1","date":"2026-12-07","submitted_at":"2026-12-07T12:07:37+08:00","first_archived":"2026-12-10","update_type":"first_publication","tags":["VLA","latent-world-transition","flow-matching","motion-prior","multimodal"],
+ "arxiv":"https://arxiv.org/abs/2612.10297v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.10297",
+ "read":"选读HTML第3—4节，PDF第4—8页方法、主结果、消融及局限；未读完全文、未核查实现。",
+ "intro":"如何让任务语义、动作块与对应世界变化在同一生成器内约束彼此？",
+ "abstract":"语义Plan、Consequence和Action三流联合注意力及独立FFN；冻结世界编码器提供未来latent监督，RAMP把可靠动作记忆与高斯噪声混合为flow source。",
+ "method":"观测/指令/状态→VLM语义与历史世界latent→三流masked BindFlow、RAMP初始化→动作块和未来latent→执行前缀再规划。",
+ "design":"horizon-causal屏蔽更晚索引，仍允许读取对齐Consequence；训练是目标混合flow状态，不能表述为完全屏蔽未来相关latent。",
+ "evidence":"LIBERO每任务50次，完整96.3%、去Consequence91.1%、宽动作头91.5%；UR5e三绘图任务各10次，N-DTW0.037、Drift0.85 cm。",
+ "limits":"单seed、真机仅平面绘图；跨论文表为文献数字；无墙钟延迟；掩码实现/训练推理差异待代码核验，不能仅凭文字断定泄漏或无泄漏。",
+ "alpha":"alphaXiv zh不可访问，中文AI Overview未取得；本文为本项目原文提炼。",
+ "inference":"同底座交叉消融世界latent可见性与Consequence损失，记录动作成功和实际延迟，检查联合训练是否带来可迁移控制收益。",
+ "availability":"官方代码/权重/数据入口未核实；已排除同名4D合成项目，不以简称去重。",
+ "retrieved_at":"2026-12-10T06:58:55+08:00","alphaxiv_checked_at":"2026-12-10T06:56:12+08:00","alphaxiv_language":null,"alphaxiv_status":"工具不可访问，中文版未取得",
+ "pdf_sha256":"5bbb48e8769467798a8d686d482d854ace67260fe9fb6bd330e1f49b264d3f15",
+ "figures":[{"kind":"pdf_crop","file":"assets/method.png","source":"https://arxiv.org/pdf/2612.10297v1","version":"v1","figure_number":2,"page":4,"box_pt":[55,65,563,334],"captured_at":"2026-12-10T07:02:40+08:00","asset_sha256":"42878d50c132b768063ed8b88c1b6e29e158c362aec8b710520ade3d29173013","visual_check":"原文方法图与两张自写卡片已逐张目视核查，内容及图注完整可读"}]
+}

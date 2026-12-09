@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Shanghai",
-  "last_report": "2026-12-09",
+  "last_report": "2026-12-10",
   "last_successful_search_cutoff": "2026-11-26T06:58:42+08:00",
   "archive_enrichment_at": "2026-10-30T19:53:57+08:00",
   "reported_ids": [
@@ -53,16 +53,20 @@
     "2612.01901",
     "2612.02020",
     "2612.04352",
+    "2612.05625",
     "2612.05971",
     "2612.06289",
-    "2612.06391"
+    "2612.06391",
+    "2612.06623",
+    "2612.10297"
   ],
-  "history_scope": "本仓库2026-10-30至2026-12-09日报和52个已归档ID；本期对照50个既有ID及历史候选，详读CarryQ和DOLA，核对CarryQ标量实现；11-26以来区间仍待补查。",
-  "notes": "2026-12-09完成CarryQ和DOLA原文选读、方法图与卡片；CarryQ MIT代码局部静态核查，DOLA真机计划筛选成本已明确。历史新增/修订/官方资源尚未系统补齐，成功边界不推进。",
-  "last_attempt_at": "2026-12-09T07:05:06+08:00",
+  "history_scope": "本仓库2026-10-30至2026-12-10日报与55个已归档ID；本期对照52个既有ID及历史候选，归档FAR-1、WorldBind、TACMI；11-26以来区间仍待补查。",
+  "notes": "2026-12-10三篇原文选读与图像卡片完成；FAR-1仅确认评测复核标签开放，WorldBind同名工作已排除，TACMI候选预算差异已记录。历史修订和资源发布待补查，成功边界不推进。",
+  "last_attempt_at": "2026-12-10T06:58:55+08:00",
   "last_attempt_status": "partial_search_report_archived",
-  "pending_interval": {"from":"2026-11-26T06:58:42+08:00","through":"2026-12-09T07:05:06+08:00","reason":"近期检索部分覆盖，待系统核对新增论文、修订、官方资源发布；不能根据搜索未命中推断无更新。"},
-  "pending_archive_ids": ["2611.23676","2611.30898","2611.34287","2611.34778","2611.37948","2612.06090","2612.06623"],
+  "pending_interval": {"from":"2026-11-26T06:58:42+08:00","through":"2026-12-10T06:58:55+08:00","reason":"近期部分覆盖，待核对新增论文、重要修订与官方资源发布；不能根据搜索未命中推断无更新。"},
+  "pending_archive_ids": ["2611.23676","2611.30898","2611.34287","2611.34778","2611.37948","2612.06090","2612.09718","2612.13002"],
+  "source_check_2026_12_10": {"record":"data/source-checks/2026-12-10-search.json","2612.06623":"PDF选读，官方介绍与评测标签README核对，模型代码权重未取得","2612.10297":"方法、消融及局限回查，掩码与对齐latent可见性待代码核验","2612.05625":"候选控制/真机协议回查；基线1候选而验证8候选；三篇alphaXiv zh未取得"},
   "source_check_2026_12_09": {"2611.35389":"原文方法/实验和代码声明选读，MIT仓库与固定提交标量函数静态核查；未运行，完整数据未核实","2612.06391":"原文方法/实验和PDF表10回查，327次生成取得25个接受计划；代码/权重/数据未取得","record":"data/source-checks/2026-12-09-search.json"},
   "source_check_2026_12_08": {"2612.01411":"HTML选读、有效PDF第4/7/8页回查；项目页Code/Weights为Coming soon；alphaXiv zh不可访问","2612.01719":"HTML方法/实验/局限/真机附录选读，PDF第3/7/10/16页回查；开放资源入口未核实，alphaXiv zh不可访问","record":"data/source-checks/2026-12-08-search.json"},
   "source_check_2026_12_07": {"2612.06289":"选读HTML第3—5节、图2—3和表1—5；作者项目页可访问；PDF缺EOF，HTML官方图替代；alphaXiv zh不可访问，代码/权重/数据未核实","2612.01411":"原文摘要及v1首发2026-12-01T17:44:25+08:00已核对，待全文与资源核查","record":"data/source-checks/2026-12-07-search.json"},
@@ -148,7 +152,7 @@
       "last_checked_at": "2026-11-24T06:59:49+08:00"
     }
   ],
-  "source_coverage": "截至2026-12-09：52篇ID去重；本期选读CarryQ/DOLA方法、实验和边界，CarryQ局部实现静态核查。扩展VLA/WAM、视频、latent action、flow、后训练与跨本体关键词；几何dorsal接口和TACMI为仅搜索摘要线索。11-26以来新增、修订、官方资源尚非完整覆盖，保留pending_interval。",
+  "source_coverage": "截至2026-12-10：55篇ID去重；选读FAR-1架构/tokenizer消融、WorldBind联合flow/内部消融及TACMI候选排序/真机条件，核对官方来源。DexWAM/PIVOT仅摘要与首发史；历史修订和官方资源尚非完整覆盖。",
   "resolved_source_checks": [
     {
       "id": "lerobot/Cosmos3-Nano",

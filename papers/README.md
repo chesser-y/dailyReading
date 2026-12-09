@@ -53,6 +53,9 @@
 - [2612.01901 · CueBridge-WAM](2612.01901-CueBridge-WAM/README.md) — CueBridge-WAM: Learning to Follow Human Demonstrations from Robot-Derived Task Contexts
 - [2612.02020 · WAM-SSIL](2612.02020-WAM-SSIL/README.md) — World Action Models Are Strong Semi-Supervised Imitation Learners
 - [2612.04352 · Praxis-1](2612.04352-Praxis-1/README.md) — Praxis-1: From Video Pretraining to Robot Control
+- [2612.05625 · TACMI](2612.05625-TACMI/README.md) — Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval
 - [2612.05971 · Next-WAM](2612.05971-Next-WAM/README.md) — Next-WAM: Any-to-any World Action Model for Robotic Manipulation
 - [2612.06289 · SuGA](2612.06289-SuGA/README.md) — SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning
 - [2612.06391 · DOLA](2612.06391-DOLA/README.md) — DOLA: Latent Action Representation Learning from Delta Observations
+- [2612.06623 · FAR-1](2612.06623-FAR-1/README.md) — FAR-1: a robotics-native omni-model
+- [2612.10297 · WorldBind](2612.10297-WorldBind/README.md) — WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies

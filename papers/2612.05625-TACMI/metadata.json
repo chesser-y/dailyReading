@@ -1,0 +1,17 @@
+{
+ "id":"2612.05625","short":"TACMI","title":"Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval","directory":"papers/2612.05625-TACMI","version":"v1","date":"2026-12-03","submitted_at":"2026-12-03T20:58:02+08:00","first_archived":"2026-12-10","update_type":"first_publication","tags":["VLA","tactile-memory","test-time-verification","contact-rich-manipulation"],
+ "arxiv":"https://arxiv.org/abs/2612.05625v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.05625",
+ "read":"选读HTML第III—V节，PDF第3—7页方法、实验和局限回查；未完整阅读全文、未核查代码。",
+ "intro":"用少量触觉示范，能否在不改变VLA输入接口的情况下选出接触纠正动作？",
+ "abstract":"π0.5按八种同义指令生成候选，把每块首个姿态目标与同一力/触觉历史编码，以最近记忆距离排序，只执行获胜首步再规划。",
+ "method":"视觉/语言/状态→VLA八候选；15步接触历史+候选首目标→MAT3 embedding→记忆最近邻评分→共用限幅/柔顺控制。",
+ "design":"记忆遮蔽动作token、查询暴露候选；不预测未来触觉，距离不是成功概率；仍需LoRA与触觉编码器训练。",
+ "evidence":"各形状/条件32次，方形21→27成功，星形6→24；较弱策略用插入记忆11次、含恢复记忆24次，无验证10次。",
+ "limits":"基线1候选而验证器8候选，预算不匹配；单策略/传感器/插接设置；恢复数据和共用控制器不可忽略；不能补造候选外动作。",
+ "alpha":"alphaXiv zh不可访问，中文AI Overview未取得；本文为本项目原文提炼。",
+ "inference":"固定8候选比较随机、无触觉与触觉排序，并切换恢复原语，分离采样覆盖与新模态信息价值。",
+ "availability":"官方代码/权重/数据入口未核实，未核查实现。",
+ "retrieved_at":"2026-12-10T06:58:55+08:00","alphaxiv_checked_at":"2026-12-10T06:56:12+08:00","alphaxiv_language":null,"alphaxiv_status":"工具不可访问，中文版未取得",
+ "pdf_sha256":"562518d933ad070725e0009706c99d98ab19a0cc9798924611c164b83a712fdc",
+ "figures":[{"kind":"pdf_crop","file":"assets/method.png","source":"https://arxiv.org/pdf/2612.05625v1","version":"v1","figure_number":3,"page":3,"box_pt":[48,196,563,357],"captured_at":"2026-12-10T07:02:40+08:00","asset_sha256":"979386910c6758153c6c19ae9d32d91aeb4ade0dbc22226e431dab4752393acc","visual_check":"原文方法图与两张自写卡片已逐张目视核查，内容及图注完整可读"}]
+}

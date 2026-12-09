@@ -1,0 +1,17 @@
+{
+ "id":"2612.06623","short":"FAR-1","title":"FAR-1: a robotics-native omni-model","directory":"papers/2612.06623-FAR-1","version":"v1","date":"2026-12-04","submitted_at":"2026-12-04T07:14:20+08:00","first_archived":"2026-12-10","update_type":"first_publication","tags":["unified-multimodal","autoregressive","MoE","visual-tokenization","world-model"],
+ "arxiv":"https://arxiv.org/abs/2612.06623v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.06623","extra_sources":["https://far.amazon/blog/far-1-base/","https://github.com/amazon-far/far-1-cleaned-benchmarks"],
+ "read":"选读PDF第4—5、9、18、20—23页；核对官方介绍及基准复核标签仓库README，未读完61页全文、未核查模型实现。",
+ "intro":"统一离散模型怎样同时保留感知、理解与生成所需的细节？",
+ "abstract":"分模态离散token统一自回归MoE；RGB高码率BSQ与masked bit modeling，重建和语义共同训练tokenizer；独立视觉推理与MoE工具调用适配不同计算预算。",
+ "method":"图像/视频→视觉编码器及离散码本→any-to-any MoE输出多模态token→视觉/文本解码器；fast路径可只用视觉模块。",
+ "design":"62B总参数不等于激活规模；视觉世界生成使用单独mid-training；动作token与预训练任务存在，但闭环动作证据不能从感知分数推得。",
+ "evidence":"匹配计算的小模型tokenizer消融支持重建+语义监督；高bit表示降低与连续特征的损失差距。图11为验证损失变化，不是机器人成功率。",
+ "limits":"动作tokenizer、控制协议和闭环成功未在选读证据中量化；过滤基准成绩不能直接对比原榜单；代码/权重和训练成本未核实。",
+ "alpha":"alphaXiv zh不可访问，中文版AI Overview未取得；本文为本项目原文提炼。",
+ "inference":"固定动作策略与视觉bit预算，测试tokenizer的重建/语义监督如何共同影响几何误差和接触任务成功。",
+ "availability":"官方基准复核标签仓库可读，非模型或原始数据发布；模型代码/权重入口未取得。",
+ "retrieved_at":"2026-12-10T06:58:55+08:00","alphaxiv_checked_at":"2026-12-10T06:56:12+08:00","alphaxiv_language":null,"alphaxiv_status":"工具不可访问，中文版未取得",
+ "pdf_sha256":"23c259781df680a4885828a47070593dbb0b2bf7ed48340f9f0f5f2fa74be9fa",
+ "figures":[{"kind":"pdf_crop","file":"assets/method.png","source":"https://arxiv.org/pdf/2612.06623v1","version":"v1","figure_number":2,"page":5,"box_pt":[70,70,550,293],"captured_at":"2026-12-10T07:02:39+08:00","asset_sha256":"370aa33ee76e6c1199594cfcd962c3dad545811bf4fb570668b0a4525de6c5c9","visual_check":"原文方法图与两张自写卡片已逐张目视核查，内容及图注完整可读"}]
+}

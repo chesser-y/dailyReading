@@ -761,6 +761,9 @@
     "id":"2612.04352","short":"Praxis-1","title":"Praxis-1: From Video Pretraining to Robot Control","date":"2026-12-03","arxiv":"https://arxiv.org/abs/2612.04352v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.04352","version":"v1","first_archived":"2026-12-05","directory":"papers/2612.04352-Praxis-1","update_type":"first_publication"
   },
   {
+    "id":"2612.05625","short":"TACMI","title":"Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval","date":"2026-12-03","arxiv":"https://arxiv.org/abs/2612.05625v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.05625","version":"v1","first_archived":"2026-12-10","directory":"papers/2612.05625-TACMI","update_type":"first_publication","tags":["VLA","tactile-memory","test-time-verification","contact-rich-manipulation"],"alphaxiv_status":"工具不可访问，中文版未取得"
+  },
+  {
     "id":"2612.05971","short":"Next-WAM","title":"Next-WAM: Any-to-any World Action Model for Robotic Manipulation","date":"2026-12-03","arxiv":"https://arxiv.org/abs/2612.05971v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.05971","version":"v1","first_archived":"2026-12-06","directory":"papers/2612.05971-Next-WAM","update_type":"first_publication","tags":["WAM","MoT","unified-multimodal","text-reasoning"]
   },
   {
@@ -768,5 +771,11 @@
   },
   {
     "id":"2612.06391","short":"DOLA","title":"DOLA: Latent Action Representation Learning from Delta Observations","date":"2026-12-04","arxiv":"https://arxiv.org/abs/2612.06391v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.06391","version":"v1","first_archived":"2026-12-09","directory":"papers/2612.06391-DOLA","update_type":"first_publication","tags":["latent-action","delta-observation","cross-embodiment","video-plan-execution"],"alphaxiv_status":"工具不可访问，中文版未取得"
+  },
+  {
+    "id":"2612.06623","short":"FAR-1","title":"FAR-1: a robotics-native omni-model","date":"2026-12-04","arxiv":"https://arxiv.org/abs/2612.06623v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.06623","version":"v1","first_archived":"2026-12-10","directory":"papers/2612.06623-FAR-1","update_type":"first_publication","tags":["unified-multimodal","autoregressive","MoE","visual-tokenization","world-model"],"alphaxiv_status":"工具不可访问，中文版未取得"
+  },
+  {
+    "id":"2612.10297","short":"WorldBind","title":"WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies","date":"2026-12-07","arxiv":"https://arxiv.org/abs/2612.10297v1","alphaxiv":"https://www.alphaxiv.org/zh/abs/2612.10297","version":"v1","first_archived":"2026-12-10","directory":"papers/2612.10297-WorldBind","update_type":"first_publication","tags":["VLA","latent-world-transition","flow-matching","motion-prior","multimodal"],"alphaxiv_status":"工具不可访问，中文版未取得"
   }
 ]
